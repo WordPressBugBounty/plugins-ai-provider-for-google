@@ -3,7 +3,7 @@ Contributors:      wordpressdotorg
 Tags:              ai, google, gemini, artificial-intelligence, connector
 Requires at least: 6.9
 Tested up to:      7.1
-Stable tag:        1.2.1
+Stable tag:        1.3.0
 Requires PHP:      7.4
 License:           GPL-2.0-or-later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
@@ -12,17 +12,18 @@ Google AI (Gemini) provider for the PHP AI Client SDK.
 
 == Description ==
 
-This plugin provides Google AI (Gemini) integration for the PHP AI Client SDK. It enables WordPress sites to use Google's Gemini models for text generation, image generation, text to speech, and other AI capabilities.
+This plugin provides Google AI (Gemini) integration for the PHP AI Client SDK. It enables WordPress sites to use Google's Gemini models for text generation, image generation, text to speech, embedding generation, and other AI capabilities.
 
 **Features:**
 
 * Text generation with Gemini models
 * Image generation with Imagen models
+* Embedding generation with any embedding-capable Google model, including multimodal embeddings from images, audio, video, and PDF documents
 * Text to Speech conversion with Gemini models
 * Function calling support
 * Automatic provider registration
 
-Available models are dynamically discovered from the Google AI API, including Gemini models for text generation and Imagen models for image generation.
+Available models are dynamically discovered from the Google AI API, including Gemini models for text generation, Imagen models for image generation, and embedding models for embedding generation.
 
 **Requirements:**
 
@@ -48,6 +49,12 @@ Visit the [Google AI Studio](https://aistudio.google.com/) to create an API key 
 No, this plugin requires the PHP AI Client plugin to be installed and activated. It provides the Google-specific implementation that the PHP AI Client uses.
 
 == Changelog ==
+
+= 1.3.0 - 2026-11-17 =
+
+**Added**
+
+- Added support for embedding generation ([#30](https://github.com/WordPress/ai-provider-for-google/pull/30)).
 
 = 1.2.1 - 2026-10-27 =
 
